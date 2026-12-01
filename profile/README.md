@@ -1,15 +1,9 @@
-Badger Gather develops, maintains, and provides software and technical infrastructure for student organizations and campus peer-support programs.
+Badger Gather is an independent software development initiative based in Wisconsin, focused on building digital tools and technical infrastructure for student organizations, educational institutions, and community-serving organizations.
 
-## Projects
+Its work includes:
 
-**Badger Supports** — Public website for UW–Madison’s student-led peer-support organization.
-
-**Connect** — An organizational management and collaboration platform.
-
-**Badger SPILL** — A confidential, written peer-support platform for campuses.
-
-**Apps Script Fleet** — Supporting automation and technical infrastructure.
-
-## Scope of Services
-
-Badger Gather provides software and related technical services. Organizations utilizing these systems retain independent authority over their governance, administration, and delivery of programs and services. Badger Gather does not directly provide peer-support services.
+- Software and application development
+- Organizational management systems
+- Workflow automation and systems integration
+- Data management and technical infrastructure
+- Ongoing software maintenance and support
