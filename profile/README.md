@@ -16,6 +16,6 @@ Organisations using Badger Gather systems retain independent authority over thei
 
 <p align="center"><a href="https://badgergather.org"><img src="assets/emblem.svg" alt="Badger Gather" width="36"></a></p>
 
-Developed and maintained by [Badger Gather LLC](https://badgergather.org).
+<p align="center">Developed and maintained by <a href="https://badgergather.org">Badger Gather LLC</a>.</p>
 
-© 2026 Badger Gather LLC. All rights reserved.
+<p align="center">© 2026 Badger Gather LLC. All rights reserved.</p>
